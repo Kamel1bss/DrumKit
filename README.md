@@ -7,6 +7,7 @@ An interactive browser-based drum kit that lets you play drum sounds using your 
 ---
 
 ## 🎵 How to Play
+> **Make sure your keyboard is set to English (EN)** before playing.  
 
 Press the following keys on your keyboard to trigger each drum sound:
 
